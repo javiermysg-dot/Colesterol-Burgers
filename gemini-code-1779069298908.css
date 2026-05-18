@@ -1,0 +1,125 @@
+/* Estilos Generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 90px; /* Espacio para que la barra inferior no tape el contenido */
+}
+
+header {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 30px 10px;
+    border-bottom: 3px solid #ffcc00;
+}
+
+header h1 {
+    color: #ffcc00;
+    margin: 0;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+
+header p {
+    color: #a0a0a0;
+    margin: 5px 0 0 0;
+    font-style: italic;
+}
+
+.menu-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.categoria h2 {
+    color: #ffcc00;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+/* Platos transformados en botones seleccionables */
+.platillo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e1e1e;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    border-left: 4px solid #ffaa00;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Ocultar el cuadrito del checkbox original */
+.pedido-check {
+    display: none;
+}
+
+/* Efecto cuando el plato está seleccionado */
+.platillo:has(.pedido-check:checked) {
+    background-color: #2a2510;
+    border-left: 4px solid #ffcc00;
+    transform: scale(1.02);
+    box-shadow: 0 0 12px rgba(255, 204, 0, 0.2);
+}
+
+.info h3 {
+    margin: 0 0 5px 0;
+    color: #ffffff;
+    font-size: 1.2rem;
+}
+
+.info p {
+    margin: 0;
+    color: #aaaaaa;
+    font-size: 0.9rem;
+    padding-right: 10px;
+}
+
+.precio {
+    font-weight: bold;
+    color: #ffcc00;
+    font-size: 1.2rem;
+    white-space: nowrap;
+}
+
+/* Barra Fija de Total */
+.barra-total {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #1a1a1a;
+    box-shadow: 0 -4px 15px rgba(0,0,0,0.5);
+    padding: 15px 20px;
+    border-top: 2px solid #ffcc00;
+    display: none; /* Se activa con JS cuando hay elementos seleccionados */
+}
+
+.total-contenido {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.monto-total {
+    color: #ffcc00;
+    font-size: 1.6rem;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 0.85rem;
+}

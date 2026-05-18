@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Interactivo - Colesterol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍔 COLESTEROL 🍟</h1>
+        <p>¡Arma tu pedido seleccionando tus platos favoritos!</p>
+    </header>
+
+    <main class="menu-container">
+        <!-- Categoría: Especialidades -->
+        <section class="categoria">
+            <h2>Nuestras Especialidades</h2>
+            
+            <label class="platillo">
+                <input type="checkbox" class="pedido-check" data-precio="8.50">
+                <div class="info">
+                    <h3>Hamburguesa Triple Especial</h3>
+                    <p>Tres carnes, queso cheddar, bacon crujiente, huevo, jamón y nuestras salsas de la casa.</p>
+                </div>
+                <span class="precio">$8.50</span>
+            </label>
+
+            <label class="platillo">
+                <input type="checkbox" class="pedido-check" data-precio="12.00">
+                <div class="info">
+                    <h3>Pasticho Familiar</h3>
+                    <p>Lasaña criolla con capas de carne molida sazonada, jamón, queso y una salsa bechamel brutal.</p>
+                </div>
+                <span class="precio">$12.00</span>
+            </label>
+
+            <label class="platillo">
+                <input type="checkbox" class="pedido-check" data-precio="5.00">
+                <div class="info">
+                    <h3>Papas Supremas</h3>
+                    <p>Cama de papas fritas crujientes bañadas en queso cheddar fundido y trozos de bacon.</p>
+                </div>
+                <span class="precio">$5.00</span>
+            </label>
+        </section>
+
+        <!-- Categoría: Bebidas -->
+        <section class="categoria">
+            <h2>Bebidas</h2>
+            
+            <label class="platillo">
+                <input type="checkbox" class="pedido-check" data-precio="1.50">
+                <div class="info">
+                    <h3>Refrescos (Variados)</h3>
+                    <p>Lata de 355ml bien fría.</p>
+                </div>
+                <span class="precio">$1.50</span>
+            </label>
+        </section>
+    </main>
+
+    <!-- Barra fija inferior para el total de la cuenta -->
+    <div class="barra-total" id="barraTotal">
+        <div class="total-contenido">
+            <span>Tu Cuenta Total:</span>
+            <span class="monto-total" id="montoTotal">$0.00</span>
+        </div>
+    </div>
+
+    <footer>
+        <p>📍 ¡Visítanos o pide tu delivery! | © 2026</p>
+    </footer>
+
+    <!-- Vinculación del archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
